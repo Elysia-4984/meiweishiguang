@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 首页：使用公开的列表图标 -->
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="首页"/>
+
+    <!-- 购物车：使用我们自己创建的图标 -->
+    <item
+        android:id="@+id/nav_cart"
+        android:icon="@drawable/ic_shopping_cart"
+        android:title="购物车"/>
+
+    <!-- 订单：使用公开的历史记录图标 -->
+    <item
+        android:id="@+id/nav_orders"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="订单"/>
+
+    <!-- 我的：使用公开的个人信息图标 -->
+    <item
+        android:id="@+id/nav_mine"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="我的"/>
+
+</menu>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="请扫描二维码支付"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <ImageView
+        android:id="@+id/qrcode_image"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:src="@drawable/qrcode"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/pay_complete_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="支付完成"
+        android:backgroundTint="@color/orange"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:padding="12dp"/>
+
+</LinearLayout>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">美味时光</string>
+    <string name="home">首页</string>
+    <string name="cart">购物车</string>
+    <string name="orders">订单</string>
+    <string name="add_to_cart">加入购物车</string>
+    <string name="total_price">总计：¥%s</string>
+    <string name="submit_order">提交订单</string>
+    <string name="empty_cart">购物车为空</string>
+    <string name="order_success">订单提交成功！</string>
+    <string name="no_orders">暂无订单</string>
+</resources>
